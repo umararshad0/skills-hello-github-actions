@@ -2,13 +2,26 @@
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-Hey umararshad0!
+This repository completes the GitHub Skills **Hello GitHub Actions** exercise.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+## Welcome workflow
 
-Remember, it's self-paced so feel free to take a break! ☕️
+The workflow in [`.github/workflows/welcome.yml`](.github/workflows/welcome.yml):
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/umararshad0/skills-hello-github-actions/issues/1)
+- Runs when a pull request is opened.
+- Uses the latest Ubuntu Actions runner.
+- Posts `Welcome to the repository!` to the pull request using GitHub CLI.
+- Requires `pull-requests: write` permission.
+
+## Exercise steps
+
+1. Create the `welcome-workflow` branch.
+2. Add the workflow trigger and permissions.
+3. Add a job and runner.
+4. Add a `gh pr comment` step.
+5. Open and merge a pull request to enable the workflow on `main`.
+
+[Open the exercise issue](https://github.com/umararshad0/skills-hello-github-actions/issues/1)
 
 ---
 
