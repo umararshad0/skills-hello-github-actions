@@ -1,27 +1,35 @@
-# Hello GitHub Actions
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+<div align="center">
 
-This repository completes the GitHub Skills **Hello GitHub Actions** exercise.
+# 🎉 Congratulations umararshad0! 🎉
 
-## Welcome workflow
+<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
 
-The workflow in [`.github/workflows/welcome.yml`](.github/workflows/welcome.yml):
+### 🌟 You've successfully completed the exercise! 🌟
 
-- Runs when a pull request is opened.
-- Uses the latest Ubuntu Actions runner.
-- Posts `Welcome to the repository!` to the pull request using GitHub CLI.
-- Requires `pull-requests: write` permission.
+## 🚀 Share Your Success!
 
-## Exercise steps
+**Show off your new skills and inspire others!**
 
-1. Create the `welcome-workflow` branch.
-2. Add the workflow trigger and permissions.
-3. Add a job and runner.
-4. Add a `gh pr comment` step.
-5. Open and merge a pull request to enable the workflow on `main`.
+<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22Hello%20GitHub%20Actions%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fumararshad0%2Fskills-hello-github-actions%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
+</a>
+<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22Hello%20GitHub%20Actions%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fumararshad0%2Fskills-hello-github-actions%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
+</a>
+<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22Hello%20GitHub%20Actions%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fumararshad0%2Fskills-hello-github-actions%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
+</a>
 
-[Open the exercise issue](https://github.com/umararshad0/skills-hello-github-actions/issues/1)
+### 🎯 What's Next?
+**Keep the momentum going!**
+
+[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/umararshad0/skills-hello-github-actions/issues/1)
+[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://skills.github.com)
+
+*There's no better way to learn than building things!* 🚀
+
+</div>
 
 ---
 
